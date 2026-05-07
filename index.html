@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario de registro</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div >
+      <form class="formulario-con-borde"> 
+        <h1>¡Registrate y unete a ala comunidad!</h1>
+        <label for="nombre">Nombre: </label>
+        <input type="text" id="nombre" name="nombre" />
+        <br />
+        <br />
+        <label for="apellido">Apellido: </label>
+        <input type="text" id="apellido" name="apellido" />
+        <br />
+        <br />
+        <label for="correo">Correo Electronico </label>
+        <input type="email" id="correo" name="correo" />
+        <br />
+        <br />
+        <label for="contraseña">Contraseña: </label>
+        <input type="password" id="contraseña" name="contraseña" />
+        <br />
+        <br />
+        <label for="confirmar_contraseña">Confirmar Contraseña: </label>
+        <input
+          type="password"
+          id="confirmar_contraseña"
+          name="confirmar_contraseña"
+        />
+        <br />
+        <br />
+        <label for="fecha_nacimiento">Fecha de nacimiento: </label>
+        <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" />
+        <br />
+        <br />
+        <label> Genero:</label>
+        <input type="radio" id="Masculino" name="Genero" value="normal" />
+        <label for="Masculino">Masculino</label>
+        <input type="radio" id="Femenino" name="Genero" value="normal" />
+        <label for="Femenino">Femenino</label>
+        <input
+          type="radio"
+          id="Prefiero no decir"
+          name="Genero"
+          value="normal"
+        />
+        <label for="Prefiero no decir">Prefiero no decir</label>
+        <br /><br />
+
+        <input type="checkbox" id="acepto" name="acepto" />
+        <label for="acepto">Suscribete a nuestro boletin de noticias</label>
+        <br /><br />
+
+        <label for="Una descripcion de mi mismo"
+          >Una descripcion de mi mismo:
+        </label>
+        <br /><br />
+        <textarea
+          id="Una descripcion de mi mismo"
+          name="Una descripcion de mi mismo"
+          rows="4"
+          cols="30"
+        ></textarea>
+        <br /><br />
+
+        <label for="Selecciona tus intereses">Selecciona tus intereses: </label>
+        <select id="Selecciona tus intereses" name="Selecciona tus intereses">
+          <option value="Musica">Musica</option>
+          <option value="Deportes">Deportes</option>
+          <option value="Viajes">Viajes</option>
+          <option value="Tecnologia">Tecnologia</option>
+        </select>
+        <br /><br />
+
+        <input type="submit" value="Registrarse" />
+      </form>
+    </div>
+  </body>
+</html>
